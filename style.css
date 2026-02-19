@@ -1,0 +1,21 @@
+      .card {
+
+        width: 200px;
+        height: 180px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 15px rgb(248, 242, 242);
+        padding: 5px;
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .tree {
+        margin-top: 0px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 200px;
+        height: 180px;
+        border: 2px solid black;
+        border-radius: 1%;
+      }
